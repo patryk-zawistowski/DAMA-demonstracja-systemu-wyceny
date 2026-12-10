@@ -165,6 +165,11 @@ cd backend
 
 Copyright © 2026 Patryk Zawistowski – NetForge. Wszelkie prawa zastrzeżone.
 Kod jest udostępniony wyłącznie do wglądu w celach prezentacji portfolio – zobacz [`LICENSE`](LICENSE).
+> **Projekt demonstracyjny (v0.3.2), wersja poglądowa.** Przygotowany z własnej inicjatywy
+> autora na podstawie cennika producenta moskitier DAMA Chojnice, aby pokazać działanie systemu
+> na prawdziwych danych. Autor nie współpracuje z firmą DAMA, a projekt nie jest jej oficjalnym
+> oprogramowaniem. Nazwa firmy i dane z cennika zostały użyte wyłącznie w celach prezentacji.
+> Autor: **Patryk Zawistowski – NetForge**.
 
 ---
 
