@@ -1,0 +1,18 @@
+Copyright (c) 2026 Patryk Zawistowski – NetForge
+Wszelkie prawa zastrzeżone. / All rights reserved.
+
+PL
+Kod źródłowy, interfejs, dokumentacja i zrzuty ekranu w tym repozytorium są udostępnione
+wyłącznie do wglądu, w celu prezentacji portfolio autora. Bez pisemnej zgody autora nie wolno
+ich kopiować, modyfikować, rozpowszechniać, sprzedawać ani wykorzystywać w innych projektach,
+w całości ani w części – z zastrzeżeniem uprawnień wynikających z bezwzględnie obowiązujących
+przepisów prawa. Projekt korzysta z bibliotek open source, które pozostają na swoich licencjach
+(m.in. React – MIT, Starlette – BSD-3-Clause, pdfplumber – MIT, Tesseract – Apache-2.0).
+Kontakt w sprawie licencji lub współpracy: Patryk Zawistowski – NetForge.
+
+EN
+The source code, user interface, documentation and screenshots in this repository are made
+available for viewing only, as part of the author's portfolio. Without the author's written
+permission they may not be copied, modified, distributed, sold or used in other projects, in
+whole or in part, except as permitted by mandatory law. Third-party open-source libraries used
+by the project remain under their own licenses.

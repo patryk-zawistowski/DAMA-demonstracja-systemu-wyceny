@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/dama.sqlite3*
+data/uploads/*
+data/branding/*
+!data/uploads/.gitkeep
+!data/branding/.gitkeep
+frontend/node_modules/
+build/
+dist-exe/
+*.spec.bak
+
+# dokumenty klientów nie trafiają do publicznego repozytorium
+data/samples/*.pdf
